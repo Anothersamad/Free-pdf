@@ -1,0 +1,18 @@
+{
+  "name": "free-pdf",
+  "version": "1.0.0",
+  "description": "A fast, private, 100% in-browser PDF toolkit — merge, split, compress, rotate, organize and convert PDFs with no uploads.",
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes serve@14 -l 8080 .",
+    "serve": "python3 -m http.server 8080",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": ["pdf", "merge", "split", "compress", "pdf-tools", "client-side", "privacy"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anothersamad/Free-pdf.git"
+  },
+  "homepage": "https://github.com/Anothersamad/Free-pdf#readme"
+}
