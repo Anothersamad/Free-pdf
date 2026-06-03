@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Free PDF — a fast, private, 100% in-browser PDF toolkit. Merge, split, compress, rotate, organize, convert images to PDF and PDF to images. No uploads, no sign-up." />
+  <meta name="theme-color" content="#e2362d" />
+  <title>Free PDF — Private, In-Browser PDF Tools</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="Free PDF home">
+        <span class="brand-mark" aria-hidden="true">PDF</span>
+        <span class="brand-name">Free<span class="brand-accent">PDF</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#/">Tools</a>
+        <a href="#/about">About</a>
+        <a class="gh-link" href="https://github.com/Anothersamad/Free-pdf" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Home / tool grid -->
+    <section id="view-home" class="view">
+      <div class="hero">
+        <div class="container">
+          <span class="hero-badge">100% private · runs in your browser</span>
+          <h1>Every PDF tool you need, <span class="accent">free.</span></h1>
+          <p class="hero-sub">Merge, split, compress, rotate, reorder and convert PDFs without uploading a single file. Everything happens on your device — nothing ever leaves your computer.</p>
+          <div class="hero-points">
+            <span>No uploads</span>
+            <span>No sign-up</span>
+            <span>No watermarks</span>
+            <span>Works offline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div id="tool-grid" class="tool-grid" role="list"><!-- populated by JS --></div>
+      </div>
+    </section>
+
+    <!-- Single tool workspace -->
+    <section id="view-tool" class="view container" hidden>
+      <button class="back-btn" type="button" data-nav="#/">&larr; All tools</button>
+      <div class="tool-head">
+        <div class="tool-head-icon" id="tool-icon" aria-hidden="true"></div>
+        <div>
+          <h1 id="tool-title">Tool</h1>
+          <p id="tool-desc" class="muted"></p>
+        </div>
+      </div>
+      <div id="tool-panel" class="tool-panel"><!-- populated by JS --></div>
+    </section>
+
+    <!-- About -->
+    <section id="view-about" class="view container" hidden>
+      <button class="back-btn" type="button" data-nav="#/">&larr; All tools</button>
+      <div class="prose">
+        <h1>About Free PDF</h1>
+        <p>Free PDF is a collection of PDF utilities that run entirely inside your web browser. There is no server, no account, and no upload step. When you pick a file, it is read into your browser's memory, processed locally with open-source libraries, and the result is offered back to you as a download.</p>
+        <h2>Why in-browser?</h2>
+        <ul>
+          <li><strong>Privacy.</strong> Your documents never touch a server. Great for contracts, IDs, and anything confidential.</li>
+          <li><strong>Speed.</strong> No upload/download round-trips — processing starts instantly.</li>
+          <li><strong>Offline.</strong> Once loaded, the tools keep working without a connection.</li>
+        </ul>
+        <h2>Built with</h2>
+        <ul>
+          <li><a href="https://github.com/Hopding/pdf-lib" target="_blank" rel="noopener">pdf-lib</a> — create and modify PDFs.</li>
+          <li><a href="https://github.com/mozilla/pdf.js" target="_blank" rel="noopener">pdf.js</a> — render PDF pages to images.</li>
+        </ul>
+        <p class="muted">Free PDF is open source under the MIT License. Contributions welcome on <a href="https://github.com/Anothersamad/Free-pdf" target="_blank" rel="noopener">GitHub</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Free PDF — open-source, in-browser PDF tools. Your files stay on your device.</p>
+      <p class="muted">MIT Licensed · <a href="https://github.com/Anothersamad/Free-pdf" target="_blank" rel="noopener">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+  <!-- Toast / status region -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Vendored libraries (no CDN required) -->
+  <script src="js/vendor/pdf-lib.min.js"></script>
+  <script src="js/vendor/pdf.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
