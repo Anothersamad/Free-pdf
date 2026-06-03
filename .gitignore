@@ -1,6 +1,11 @@
 # Dependencies
 node_modules/
 
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
 # OS / editor
 .DS_Store
 Thumbs.db
@@ -15,3 +20,12 @@ npm-debug.log*
 # Build / temp
 dist/
 .tmp/
+
+# Environment
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Lock
+package-lock.json
